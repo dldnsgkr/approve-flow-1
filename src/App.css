@@ -1,0 +1,49 @@
+.clock-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+.clock-wrapper {
+  text-align: center;
+}
+
+.time {
+  font-size: clamp(4rem, 15vw, 10rem);
+  font-weight: 200;
+  color: #ffffff;
+  font-family: 'SF Mono', 'Fira Code', 'Monaco', 'Consolas', monospace;
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.date {
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 300;
+  margin-top: 1rem;
+  letter-spacing: 0.1em;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+/* 반응형 조정 */
+@media (max-width: 480px) {
+  .time {
+    letter-spacing: 0.02em;
+  }
+  
+  .date {
+    padding: 0 1rem;
+  }
+}
